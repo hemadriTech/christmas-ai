@@ -1,0 +1,651 @@
+.card-main {
+    background: #fff;
+    border-radius: 20px;
+    /* display: flex; */
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* width: 100%; */
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+.card-main:hover {
+    transition: all 0.4s ease-out;
+    box-shadow: 0px 4px 8px rgba(38, 38, 38, 0.2);
+    top: -4px;
+    /* border: 1px solid #cccccc; */
+    background-color: white;
+}
+
+table.dataTable th,
+table.dataTable td {
+    white-space: nowrap !important;
+}
+
+.card-inners {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 66px;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.card-inners h3 {
+    color: antiquewhite;
+    margin: 0;
+    padding: 0;
+    font-size: 50px;
+    font-weight: 700;
+    color: #dd4b39;
+}
+
+.view-box h2 {
+    margin: 0;
+    padding-bottom: 10px;
+    font-size: 32px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.view-box a {
+    color: #000;
+    font-weight: 400;
+    font-size: 20px;
+    text-transform: capitalize;
+}
+.view-box a:hover {
+    text-decoration: none;
+}
+
+.Vehical-card-main {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.vehical-display-set {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.vehical-display-set h2 {
+    margin: 0;
+    padding: 0;
+    font-size: 26px;
+    font-weight: 500;
+}
+
+button.btn.vehical-btn {
+    background: #dd4b39;
+    color: #fff;
+    padding: 12px 30px;
+    font-weight: 400;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+a.vehical-btn {
+    background: #dd4b39;
+    color: #fff;
+    padding: 12px 30px;
+    font-weight: 400;
+    font-size: 16px;
+}
+.custom-padding .table > thead > tr > th {
+    padding: 18px !important;
+}
+.custom-padding .table > tbody > tr > td {
+    padding: 18px !important;
+}
+
+a.vehical-btn:hover {
+    background: #ff6f6f;
+    color: #fff;
+}
+
+.custom-padding {
+    padding-top: 10px;
+}
+
+button.btn.vehical-btn-cancle {
+    background: #ff3f3fbf;
+    color: #fff;
+    padding: 12px 30px;
+    font-weight: 400;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+button.btn.vehical-btn:focus {
+    outline: none;
+    box-shadow: none;
+}
+button.btn.vehical-btn:hover {
+    background: #ff6f6f;
+}
+
+button.btn.vehical-btn i {
+    padding-right: 10px;
+    font-weight: 400;
+}
+
+.top-information,
+.bottom-information {
+    padding: 0 20px;
+}
+.main-list-table {
+    padding-top: 20px;
+}
+.main-list-table .table > tbody > tr > td,
+.table > tbody > tr > th,
+.table > tfoot > tr > td,
+.table > tfoot > tr > th,
+.table > thead > tr > td,
+.table > thead > tr > th {
+    vertical-align: middle !important;
+}
+.main-list-table .dataTables_wrapper div.dataTables_filter input {
+    margin-left: 0.5em;
+    display: inline-block;
+    width: 76%;
+}
+
+.main-list-table
+    table.dataTable.dtr-inline.collapsed
+    > tbody
+    > tr[role="row"]
+    > td:first-child:before,
+.main-list-tabletable.dataTable.dtr-inline.collapsed
+    > tbody
+    > tr[role="row"]
+    > th:first-child:before {
+    background-color: #29cc97;
+    top: 14px;
+    width: 16px;
+    height: 16px;
+    line-height: 16px;
+    border: 0;
+    font-weight: bold;
+    box-shadow: none;
+}
+
+.main-list-table
+    table.dataTable.dtr-inline.collapsed
+    > tbody
+    > tr.parent
+    > td:first-child:before,
+.main-list-table
+    table.dataTable.dtr-inline.collapsed
+    > tbody
+    > tr.parent
+    > th:first-child:before {
+    background-color: fec400;
+}
+.cutom-fom input[type="email"],
+.cutom-fom input[type="number"],
+.cutom-fom input[type="password"],
+.cutom-fom input[type="text"] {
+    height: 52px !important;
+    /* border-radius: 10px !important; */
+}
+
+.cutom-fom .modal-title h2 {
+    font-size: 32px !important;
+    font-weight: 500 !important;
+}
+
+.cutom-fom .modal-content {
+    border-radius: 15px !important;
+}
+
+.cutom-fom .modal-title {
+    display: contents !important;
+}
+
+.cutom-fom .close {
+    float: right;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1;
+    color: #000;
+    text-shadow: 0 1px 0 #fff;
+
+    opacity: 1;
+}
+
+.cutom-fom .checks-sets {
+    display: flex;
+    gap: 40px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.cutom-fom .checks-sets label {
+    color: #000;
+    font-weight: 400;
+    font-size: 18px !important;
+    margin: 0;
+    padding: 0;
+}
+
+.cutom-fom .checks-sets input[type="checkbox"] {
+    width: 26px;
+    height: 26px;
+    margin: 0;
+    padding: 0;
+}
+
+.cutom-fom .form-check.form-check-inline {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.custm-srets {
+    padding: 30px;
+}
+label.set-fonts-owener {
+    font-size: 16px !important;
+    padding-top: 10px;
+    font-weight: 600 !important;
+}
+
+.main-apnels-sents {
+    padding-top: 25px;
+}
+
+.cards-innar-padd {
+    padding: 40px 0px 15px 0px;
+}
+
+.deyail_list {
+    /* display: flex; */
+    align-items: center;
+    /* height: 100%; */
+    width: 100%;
+    position: relative;
+    padding: 0px 40px 0px 40px;
+}
+
+.destil-main ul li {
+    padding: 0;
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 40px;
+    /* margin-bottom: 30px; */
+    list-style: none;
+    /* list-style-type: circle; */
+}
+
+.destil-main ul li:before {
+    /* the custom styled bullets */
+    background-color: #dd4b39;
+    border-radius: 50%;
+    content: "";
+    display: inline-block;
+    margin-right: 10px;
+    margin-bottom: 2px;
+    height: 10px;
+    width: 10px;
+}
+
+.destil-main ul {
+    margin: 0;
+    padding: 0px 0px 15px 0px;
+}
+
+.destil-main ul li strong {
+    padding-right: 10px;
+}
+.pad-cumstom {
+    padding-top: 30px !important;
+}
+
+.form-control {
+    height: 42px !important;
+}
+
+.Vehical-card-main .nav-tabs > li.active > a,
+.Vehical-card-main .nav-tabs > li.active > a:focus,
+.Vehical-card-main .nav-tabs > li.active > a:hover {
+    color: #000 !important;
+    cursor: default;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-bottom-color: transparent;
+    font-size: 16px !important;
+}
+
+.Vehical-card-main .nav-tabs > li > a {
+    margin-right: 2px;
+    line-height: 1.42857143;
+    border: 1px solid transparent;
+    border-radius: 4px 4px 0 0;
+    color: #888888 !important;
+    font-size: 16px;
+    /* background: #D9D9D9; */
+}
+
+.form-check.custom-radio-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+    padding-top: 10px;
+}
+
+.form-check.custom-radio-box input[type="radio"] {
+    width: 29px;
+    height: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.form-check.custom-radio-box label {
+    font-size: 20px;
+    margin: 0;
+    color: #000;
+    font-weight: 400;
+}
+.text-danger,
+.text-success {
+    font-weight: 700;
+}
+.add-title h2 {
+    font-size: 20px;
+    font-weight: 500;
+}
+textarea.cutomares-control {
+    height: unset !important;
+}
+
+.sets-radip-flex {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.sets-radip-flex label {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.sets-radip-flex input[type="radio"] {
+    width: 22px;
+    height: 22px;
+    vertical-align: bottom;
+    /* display: flex; */
+    /* align-items: center; */
+    margin-right: 10px;
+    margin-top: 0px;
+}
+.button-sets-gh {
+    padding-top: 20px;
+}
+
+.hideDiv {
+    display: none !important;
+}
+
+.showDiv {
+    display: block !important;
+}
+
+.cutom-border-display {
+    border: 1px solid #d1d1d1;
+    padding: 10px;
+}
+
+.close-btn-main {
+    position: absolute;
+    top: -4px;
+    right: 9px;
+    background: red;
+    color: #fff !important;
+    border-radius: 50%;
+    padding: 7px;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    line-height: 0;
+}
+
+.trip-card-main {
+    border: 1px solid #000;
+    border-radius: 20px;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.trip-card-main:hover {
+    transition: all 0.4s ease-out;
+    box-shadow: 0px 4px 8px rgba(38, 38, 38, 0.2);
+    top: -4px;
+    /* border: 1px solid #cccccc; */
+    background-color: white;
+}
+
+.hedaer-trip-innar {
+    background: #dff4ff;
+    padding: 20px;
+    text-align: center;
+    /* border-radius: 54px; */
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.hedaer-trip-innar h2 {
+    font-size: 18px;
+    margin: 0;
+    font-weight: 600;
+}
+.hedaer-trip-innar h2::before {
+    background-color: #dd4b39;
+    border-radius: 50%;
+    content: "";
+    display: inline-block;
+    margin-right: 10px;
+    margin-bottom: 2px;
+    height: 10px;
+    width: 10px;
+}
+
+.trip-cafrd-main {
+    padding: 20px;
+}
+.trip-cafrd-main ul {
+    padding: 0;
+}
+
+.trip-cafrd-main ul li {
+    line-height: 40px;
+    font-weight: 400;
+    font-size: 18px;
+    list-style: none;
+}
+
+.trip-footer-innar {
+    background: #dd4b39;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.trip-footer-innar h2 {
+    font-size: 18px;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+    /* border-bottom-left-radius: 20px; */
+    margin: 0;
+}
+.modal-title {
+    display: contents !important;
+}
+
+@media (max-width: 768px) {
+    .vehical-display-set h2 {
+        font-size: 16px;
+        padding-bottom: 10px;
+        text-align: center;
+    }
+    label.set-fonts-owener {
+        font-size: 16px !important;
+        padding-top: 10px;
+    }
+}
+
+@media (max-width: 767px) {
+    .modal-title {
+        display: contents !important;
+        font-size: 22px;
+    }
+    .destil-main ul li {
+        font-size: 14px;
+    }
+    .deyail_list {
+        /* display: flex; */
+        align-items: center;
+        /* height: 100%; */
+        width: 100%;
+        position: relative;
+        padding: 0px 0px 0px 0px;
+    }
+    .vehical-display-set {
+        display: block;
+    }
+    .set-padding-custom {
+        padding: 10px;
+    }
+    .card-inners {
+        display: block;
+        align-items: center;
+        padding: 20px;
+        text-align: center;
+    }
+    .card-inners h3 {
+        font-size: 36px;
+    }
+    .card-inners img {
+        padding-bottom: 15px;
+    }
+    .view-box h2 {
+        font-size: 26px;
+    }
+    .view-box a {
+        font-size: 16px;
+    }
+    .content-wrapper {
+        padding-top: 90px;
+    }
+    .content-header > h1 {
+        margin: 0;
+        font-size: 20px;
+        font-weight: 600;
+        padding-bottom: 25px;
+    }
+    .skin-blue .main-header .navbar {
+        background-color: white;
+    }
+    .skin-blue .main-header .navbar .nav > li > a {
+        background: #fff;
+        padding: 25px 10px;
+        border-radius: 0px;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .skin-blue .main-header .logo {
+        background-color: #fff;
+        color: #ffffff;
+        border-bottom: 0 solid transparent;
+        display: flex;
+        align-items: center;
+        border-radius: 0px;
+        text-align: center;
+        justify-content: center;
+    }
+    .main-sidebar {
+        min-height: 90%;
+    }
+    label.set-fonts-owener {
+        font-size: 14px !important;
+        padding-top: 10px;
+    }
+    .Vehical-card-main {
+        padding: 20px 10px 20px 10px;
+    }
+    .form-check.custom-radio-box label {
+        font-size: 16px;
+        margin: 0;
+        color: #000;
+        font-weight: 400;
+    }
+    .form-check.custom-radio-box input[type="radio"] {
+        width: 20px;
+        height: 20px;
+        margin: 0;
+        padding: 0;
+    }
+    .form-control {
+        height: 46px !important;
+    }
+    button.btn.vehical-btn-cancle,
+    button.btn.vehical-btn {
+        color: #fff;
+        padding: 12px 30px;
+        font-weight: 400;
+        font-size: 16px;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        margin-top: 20px;
+    }
+    .cutom-fom .modal-title {
+        display: contents !important;
+        font-size: 20px;
+    }
+    .cutom-fom .checks-sets {
+        display: grid;
+        gap: 10px;
+        padding-top: 10px;
+        padding-bottom: 5px;
+        grid-template-columns: 2fr auto;
+    }
+    .cutom-fom .checks-sets label {
+        font-size: 16px !important;
+    }
+    .cutom-fom .checks-sets input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        margin: 0;
+        padding: 0;
+    }
+    a.vehical-btn {
+        background: #dd4b39;
+        color: #fff;
+        padding: 12px 30px;
+        font-weight: 400;
+        font-size: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .Vehical-card-main .nav-tabs > li.active > a {
+        font-size: 16px !important;
+    }
+    .Vehical-card-main .nav-tabs > li.active > a,
+    .Vehical-card-main .nav-tabs > li > a {
+        font-size: 16px !important;
+    }
+}

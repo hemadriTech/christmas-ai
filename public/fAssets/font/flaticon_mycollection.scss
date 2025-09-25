@@ -1,0 +1,49 @@
+$flaticon_mycollection-font: "flaticon_mycollection";
+
+@font-face {
+    font-family: $flaticon_mycollection-font;
+    src: url("./flaticon_mycollection.woff2?0b431089ab9922457f8022dcd181c09c") format("woff2"),
+url("./flaticon_mycollection.woff?0b431089ab9922457f8022dcd181c09c") format("woff"),
+url("./flaticon_mycollection.eot?0b431089ab9922457f8022dcd181c09c#iefix") format("embedded-opentype"),
+url("./flaticon_mycollection.ttf?0b431089ab9922457f8022dcd181c09c") format("truetype"),
+url("./flaticon_mycollection.svg?0b431089ab9922457f8022dcd181c09c#flaticon_mycollection") format("svg");
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+    font-family: flaticon_mycollection !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+$flaticon_mycollection-map: (
+    "home": "\f101",
+    "car": "\f102",
+    "driver": "\f103",
+    "pin": "\f104",
+    "wallet": "\f105",
+    "clipboard": "\f106",
+);
+
+.flaticon-home:before {
+    content: map-get($flaticon_mycollection-map, "home");
+}
+.flaticon-car:before {
+    content: map-get($flaticon_mycollection-map, "car");
+}
+.flaticon-driver:before {
+    content: map-get($flaticon_mycollection-map, "driver");
+}
+.flaticon-pin:before {
+    content: map-get($flaticon_mycollection-map, "pin");
+}
+.flaticon-wallet:before {
+    content: map-get($flaticon_mycollection-map, "wallet");
+}
+.flaticon-clipboard:before {
+    content: map-get($flaticon_mycollection-map, "clipboard");
+}

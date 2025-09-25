@@ -1,0 +1,254 @@
+* {
+    padding: 0;
+    margin: 0;
+    outline: none;
+}
+body {
+    font-family: "Poppins", sans-serif !important;
+    height: 100vh;
+    color: #3a3e42 !important;
+    background: #ff000012 !important;
+}
+
+.AppFormLeft {
+    background: #fff;
+    border-radius: 30px;
+
+    width: 100%;
+    padding: 50px;
+    border: 1px solid #c4c4c4;
+}
+.AppForm .AppFormLeft h1 {
+    font-size: 28px;
+    line-height: 40px;
+    font-weight: 600;
+    /* padding-top: 20px;
+    padding-bottom: 20px; */
+    margin: 0;
+    text-transform: capitalize;
+    color: #000 !important;
+}
+.AppForm .AppFormLeft input:focus {
+    border-color: #ced4da;
+}
+.AppForm .AppFormLeft input::placeholder {
+    font-size: 15px;
+}
+.AppForm .AppFormLeft i {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.AppForm .AppFormLeft a {
+    color: #3a3e42;
+}
+.AppForm .AppFormLeft button {
+    border-radius: 10px;
+    line-height: 29px;
+    background: #ff4242;
+    text-transform: capitalize !important;
+}
+.AppForm .AppFormLeft p span {
+    padding-left: 20px;
+    text-transform: capitalize;
+}
+.AppForm .AppFormLeft p span.set-linesd {
+    color: #1c1c1c;
+    border-right: 1px solid #000;
+    padding-right: 10px;
+    text-transform: capitalize;
+    font-weight: 400;
+}
+.AppForm .AppFormRight h2 {
+    z-index: 1;
+}
+
+.AppForm .AppFormRight p {
+    z-index: 1;
+}
+
+.container-fom form {
+    text-align: left;
+    padding-top: 20px;
+}
+
+.container-fom label {
+    color: #000;
+    font-weight: 500;
+}
+
+.container-fom input,
+.container-fom textarea {
+    /* to create space for placing icon*/
+    padding-left: 47px;
+    border-color: transparent;
+    background-color: #f2f2f2;
+    border-radius: 10px;
+    height: 52px;
+    margin-bottom: 20px;
+}
+
+.container-fom input,
+.container-fom textarea:focus {
+    box-shadow: none !important;
+}
+
+.logi-img-login {
+    padding-bottom: 25px;
+}
+
+.container-fom .btn-default:hover,
+.container-fom .btn-default:focus {
+    box-shadow: none !important;
+
+    color: #f1f1f1;
+    border-color: transparent;
+    outline: 0px auto -webkit-focus-ring-color;
+}
+
+/*position should be relative and z-index greater than one*/
+.container-fom img.icon-img {
+    position: relative;
+    float: left;
+    margin-left: 19px;
+    margin-top: -54px;
+    z-index: 2;
+}
+
+.container-fom .icon-textarea {
+    float: left;
+    margin-left: 8px;
+    margin-top: -104px;
+    position: relative;
+    z-index: 2;
+}
+
+.logi-img-login h2 {
+    font-weight: 600;
+    padding-top: 10px;
+    font-size: 34px;
+    text-transform: capitalize;
+
+    line-height: 55px;
+}
+
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+}
+.title {
+    max-width: 400px;
+    margin: auto;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+}
+.title h3 {
+    font-weight: bold;
+}
+.title p {
+    font-size: 12px;
+    color: #118a44;
+}
+.title p.msg {
+    color: initial;
+    text-align: initial;
+    font-weight: bold;
+}
+.otp-input-fields {
+    margin: auto;
+    background-color: white;
+    box-shadow: 0px 0px 8px 0px #020250 44;
+    max-width: 100%;
+    width: auto;
+    /* display: flex; */
+    justify-content: center;
+    gap: 10px;
+    padding: 10px 0px 0px 0px;
+}
+.otp-input-fields input {
+    height: 60px;
+    width: 69px;
+    background-color: #f2f2f2;
+    border-radius: 4px;
+    border: none;
+    text-align: center;
+    outline: none;
+    font-size: 20px;
+    padding: 0 !important;
+    /* Firefox */
+}
+.otp-input-fields input::-webkit-outer-spin-button,
+.otp-input-fields input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+.otp-input-fields input[type="number"] {
+    -moz-appearance: textfield;
+}
+.otp-input-fields input:focus {
+    border-width: 2px;
+    border-color: #287a1a;
+    font-size: 20px;
+}
+.result {
+    max-width: 400px;
+    margin: auto;
+    padding: 24px;
+    text-align: center;
+    display: none;
+}
+.result p {
+    font-size: 24px;
+    font-family: "Antonio", sans-serif;
+    opacity: 1;
+    transition: color 0.5s ease;
+}
+.result p._ok {
+    color: green;
+}
+
+.hideDiv {
+    display: none !important;
+}
+.showDiv {
+    display: block !important;
+}
+
+@media (max-width: 767px) {
+    .AppFormLeft {
+        background: #fff;
+        border-radius: 30px;
+        width: 100%;
+        padding: 15px;
+    }
+    .AppForm .AppFormLeft h1 {
+        font-size: 22px;
+        line-height: 30px;
+        font-weight: 600;
+        padding-top: 20px;
+        padding-bottom: 10px;
+        margin: 0;
+        text-transform: capitalize;
+        color: #000 !important;
+        text-align: justify;
+        word-break: break-all;
+    }
+    .AppForm .AppFormLeft p span,
+    .AppForm .AppFormLeft p span.set-linesd {
+        font-size: 14px;
+    }
+    .otp-input-fields input {
+        height: 40px;
+        width: 38px;
+        background-color: #f2f2f2;
+        border-radius: 4px;
+        border: none;
+        text-align: center;
+        outline: none;
+        font-size: 20px;
+        padding: 0 !important;
+    }
+}
